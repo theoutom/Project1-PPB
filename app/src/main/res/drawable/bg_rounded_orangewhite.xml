@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna latar belakang (bisa diganti sesuka hati) -->
+    <solid android:color="#ff6252" />
+
+    <!-- Ketajaman sudut (makin besar dp, makin bulat) -->
+    <corners android:radius="100dp" />
+
+    <!-- Garis pinggir (opsional) -->
+    <stroke
+        android:width="2dp"
+        android:color="#ffffff" />
+</shape>
